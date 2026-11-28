@@ -75,8 +75,14 @@
   @media (max-width: 860px) { .pm-steps, .pm-split { grid-template-columns: 1fr; } .pm-hero { padding-top: 44px; } }
 </style>
 <script src="config.js"></script>
+<!--pm-theme-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Unbounded:wght@400;500;600;700;800;900&amp;display=swap">
+<link rel="stylesheet" href="../css/theme.css?v=99d8486b5f">
+<style id="theme">:root{--bg:#07070B;--bg2:#0D0D11;--panel:#101018;--panel2:#1A1A22;--panel3:#25252C;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--text:#F5F5FA;--soft:#CFCFD4;--muted:#00CCFF;--dim:#0287AA;--violet:#7870F6;--violet2:#A19BF9;--violet3:#C2BFFB;--sky:#00E1FF;--sky2:#4DEAFF;--teal:#FFE600;--teal2:#FFEE4D;--violet-rgb:120 112 246;--violet2-rgb:161 155 249;--violet3-rgb:194 191 251;--sky-rgb:0 225 255;--sky2-rgb:77 234 255;--teal-rgb:255 230 0;--teal2-rgb:255 238 77;--grad:linear-gradient(120deg, #A19BF9 0%, #4DEAFF 50%, #FFEE4D 100%);--link:#BCB8FB;--hi:#fff;--ink:255 255 255;--bg-rgb:7 7 11;--panel-rgb:16 16 24;--shade:0 0 0;--shadow-k:1;--r:4px;--r-sm:3px;--btn-r:4px;--font:"Unbounded", system-ui, sans-serif;--font-h:"IBM Plex Sans", system-ui, sans-serif;--hw:400;--hs:1.25;--bs:1;--ht:0.01em;--wrap:1200px;--sec-pad:72px;--on-acc:#070912;--on-solid:#070912;--hero-ov:0.55}html{color-scheme:dark}</style>
+<script>document.documentElement.classList.add("mo-js");setTimeout(function(){if(!window.__moReady)document.documentElement.classList.remove("mo-js")},2500)</script>
+<!--/pm-theme-->
 </head>
-<body class="app-page">
+<body class="app-page th th-dark tpl-neonnoir hl-center hh-auto nv-glass cards-glass hd-left bs-square btns-glow ft-simple bgfx-scanlines anim-full h-upper mo-slide bg-move hv-glow shimmer" data-pm-theme="th th-dark tpl-neonnoir hl-center hh-auto nv-glass cards-glass hd-left bs-square btns-glow ft-simple bgfx-scanlines anim-full h-upper mo-slide bg-move hv-glow shimmer">
 <div class="ambient" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="gridlines"></span></div>
 <header class="nav">
   <div class="wrap">
@@ -213,5 +219,6 @@
   if (location.hash === '#buy' && new URLSearchParams(location.search).has('checkout')) buy.click();
 })();
 </script>
+<!--pm-theme--><script type="module" src="../js/motion.js?v=6f2458ed4e"></script><!--/pm-theme-->
 </body>
 </html>

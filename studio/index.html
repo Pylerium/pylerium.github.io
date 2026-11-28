@@ -81,8 +81,14 @@
   .btn.primary.ps { background: linear-gradient(110deg, #5EEAD4, #38BDF8); color: #04201C; }
   @media (max-width: 860px) { .ps-steps, .ps-split, .ps-split.rev { grid-template-columns: 1fr; } .ps-split.rev > :first-child { order: 0; } .ps-hero { padding-top: 44px; } }
 </style>
+<!--pm-theme-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../css/theme.css?v=99d8486b5f">
+<style id="theme">:root{--bg:#0A0014;--bg2:#10061A;--panel:#140226;--panel2:#1E0C30;--panel3:#29173A;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--text:#FBEAFF;--soft:#D4C5D9;--muted:#A88BC0;--dim:#715A84;--violet:#FF2BD6;--violet2:#FF6BE2;--violet3:#FFA0ED;--sky:#00E5FF;--sky2:#4DEDFF;--teal:#FAFF00;--teal2:#FCFF4D;--violet-rgb:255 43 214;--violet2-rgb:255 107 226;--violet3-rgb:255 160 237;--sky-rgb:0 229 255;--sky2-rgb:77 237 255;--teal-rgb:250 255 0;--teal2-rgb:252 255 77;--grad:linear-gradient(120deg, #FF6BE2 0%, #4DEDFF 50%, #FCFF4D 100%);--link:#FF95EB;--hi:#fff;--ink:255 255 255;--bg-rgb:10 0 20;--panel-rgb:20 2 38;--shade:0 0 0;--shadow-k:1;--r:4px;--r-sm:3px;--btn-r:4px;--font:"Space Grotesk", system-ui, sans-serif;--font-h:"Orbitron", system-ui, sans-serif;--hw:800;--hs:0.9;--bs:1;--ht:0em;--wrap:1200px;--sec-pad:72px;--on-acc:#070912;--on-solid:#070912;--hero-ov:0.55}html{color-scheme:dark}</style>
+<script>document.documentElement.classList.add("mo-js");setTimeout(function(){if(!window.__moReady)document.documentElement.classList.remove("mo-js")},2500)</script>
+<!--/pm-theme-->
 </head>
-<body class="app-page">
+<body class="app-page th th-dark tpl-cyber hl-center hh-auto nv-glass cards-outline hd-left bs-square btns-glow ft-simple bgfx-grid anim-full h-upper mo-flip bg-move hv-glow shimmer cur-spot" data-pm-theme="th th-dark tpl-cyber hl-center hh-auto nv-glass cards-outline hd-left bs-square btns-glow ft-simple bgfx-grid anim-full h-upper mo-flip bg-move hv-glow shimmer cur-spot">
 <div class="ambient" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="gridlines"></span></div>
 <header class="nav">
   <div class="wrap">
@@ -250,5 +256,6 @@
     }).catch(() => {});
 })();
 </script>
+<!--pm-theme--><script type="module" src="../js/motion.js?v=6f2458ed4e"></script><!--/pm-theme-->
 </body>
 </html>
