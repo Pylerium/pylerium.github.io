@@ -134,8 +134,7 @@
     "community": false,
     "createdAt": "2026-11-22",
     "updatedAt": "2026-11-30",
-    "socialImage": "pylerium-manager/social-mx33b4rr.png",
-    "downloadCount": 53
+    "socialImage": "pylerium-manager/social-mx33b4rr.png"
   },
   {
     "id": "pagepackage",
@@ -276,8 +275,7 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-24",
-    "downloadCount": 4
+    "updatedAt": "2026-11-24"
   },
   {
     "id": "hexdrive360",
@@ -398,8 +396,7 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-25",
-    "downloadCount": 16
+    "updatedAt": "2026-11-25"
   },
   {
     "id": "pylerium-player",
@@ -460,8 +457,7 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-24",
-    "downloadCount": 7
+    "updatedAt": "2026-11-24"
   },
   {
     "id": "pylerium-purge",
@@ -514,8 +510,7 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-25",
-    "downloadCount": 4
+    "updatedAt": "2026-11-25"
   },
   {
     "id": "speak",
@@ -567,8 +562,7 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-27",
-    "downloadCount": 2
+    "updatedAt": "2026-11-27"
   },
   {
     "id": "hypnagogia",
@@ -626,8 +620,7 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-27",
-    "downloadCount": 1
+    "updatedAt": "2026-11-27"
   },
   {
     "id": "platypusbrowser",
@@ -669,7 +662,6 @@
     "embedCode": "",
     "changelog": [],
     "community": false,
-    "updatedAt": "2026-10-24",
-    "downloadCount": 0
+    "updatedAt": "2026-10-24"
   }
 ]
