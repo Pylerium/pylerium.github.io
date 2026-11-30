@@ -1,7 +1,7 @@
 // Ratings and reviews: stars on app cards, a ratings panel on app pages and in the app dialog, the "rate this app" form,
 // and visitor reviews inside Reviews blocks. Totals come from the studio's own rating service (if it has one) plus the
 // reviews the studio added by hand in Pylerium Manager. Nothing here needs an account.
-import { icon, esc } from './render.js?v=09517f8f31';
+import { icon, esc } from './render.js?v=39ac9e3bbc';
 
 const D = JSON.parse(document.getElementById('site-data').textContent);
 const RT = D.ratings || {};

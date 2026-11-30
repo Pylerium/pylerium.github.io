@@ -1,6 +1,6 @@
 // Website builder blocks: countdowns, numbers that count up, the gallery lightbox and email sign-up forms.
 // Loaded only by pages that contain one of these blocks. The blocks themselves are pre-rendered by the builder.
-import { icon } from './render.js?v=09517f8f31';
+import { icon } from './render.js?v=39ac9e3bbc';
 
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || document.body.classList.contains('anim-none');

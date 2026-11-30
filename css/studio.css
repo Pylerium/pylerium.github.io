@@ -223,6 +223,7 @@ dialog.short-dlg::backdrop { background: rgb(var(--bg-rgb) / .85); backdrop-filt
   background: linear-gradient(180deg, rgb(var(--panel-rgb) / .82), rgb(var(--panel-rgb) / .92)); border: 1px solid var(--line); transition: transform .3s var(--ease), border-color .3s; }
 .fcard:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--pc) 55%, transparent); }
 .fcard.p-x { --pc: #E7E9EA; } .fcard.p-mastodon { --pc: #8C8DFF; } .fcard.p-devto { --pc: var(--link); } .fcard.p-telegram { --pc: #2AABEE; } .fcard.p-linkedin { --pc: #0A66C2; }
+.fcard.p-bluesky { --pc: #3D8BFF; } .fcard.p-hashnode { --pc: #3F6CF5; } .fcard.p-wordpress { --pc: #4BA3D3; } .fcard.p-ghost { --pc: var(--link); }
 .fc-top { display: flex; align-items: center; gap: 10px; font-size: 14px; }
 .fc-net { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; color: var(--pc); background: color-mix(in srgb, var(--pc) 14%, transparent); border: 1px solid color-mix(in srgb, var(--pc) 28%, transparent); }
 .fc-net .i { width: 17px; height: 17px; }
