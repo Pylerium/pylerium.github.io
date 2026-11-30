@@ -1,10 +1,18 @@
 {
-  "version": "1.7.2",
-  "file": "PyleriumManager-1.7.2-Windows.zip",
-  "size": 36354600,
-  "sha256": "14e8de43d99912e6aafc8df5e8e7dab99d206615f80f1ac67aed8af421bc804f",
-  "date": "2026-11-28",
-  "notes": "One-click updates: from this version on, Pylerium Manager asks, then installs new versions for you. Also new: Promo Studio rebuilt with directed videos, a timeline editor, voice-over written by your own Ollama model that follows what each screen shows, and your own Icon Studio; capture page elements from any website, with deep scan; ask for an email before a download; phone access; and a refreshed dashboard and Edit Studio.",
-  "signature": "+79GyxhPa5b4gSQfwcPEdSbv/Wea5VRyHeEfmy9PCZPBrC5eAHi0biEa+POqTDOsOpilQ5rxNrIoO2DCbm54BQ==",
-  "downloadUrl": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-v1.7.2/PyleriumManager-1.7.2-Windows.zip"
+  "version": "1.7.3",
+  "file": "PyleriumManager-1.7.3-Windows.zip",
+  "size": 36634716,
+  "sha256": "ac539d41c9abc7bce0afe91da22de190a9259ee0eb322503858f09deb043bcb1",
+  "date": "2026-11-30",
+  "notes": "Natural voices: download the Kokoro voice pack (54 voices, 9 languages, offline) right from Promo Studio, checked against this version's fingerprint, with resume, update, repair and remove. New speech settings for every voice-over: pitch, voice character (warm, broadcast, podcast, radio and more), room, volume, even loudness, de-essing, silence trimming, breath before lines, sentence pauses, how version numbers, prices, symbols, acronyms and web addresses are read, and a pronunciation list. Promo Studio's video preview no longer flickers on phones. 23 new connectors: Bluesky, Threads, Facebook Pages, Instagram, Reddit, Pinterest, Tumblr, Lemmy, Misskey, Hashnode, WordPress, Ghost, Buttondown, Kit, Slack, Microsoft Teams, Google Chat, Matrix, ntfy, webhooks, Gumroad, Lemon Squeezy and Plausible. Edit Studio: keyframed effects, 39 effects, pro viewer. Icon Studio rebuilt.",
+  "voicePack": {
+    "version": "de85e7c0d7ba",
+    "file": "PyleriumManager-VoicePack.zip",
+    "size": 378699803,
+    "sha256": "de85e7c0d7ba16ced53b2867bef2556136c5432c6f361b0809e29932d554b9f0",
+    "tag": "pylerium-manager-voice-de85e7c0d7ba",
+    "url": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-voice-de85e7c0d7ba/PyleriumManager-VoicePack.zip"
+  },
+  "signature": "sEDxCfrj0jl2HaEqSSqCUf4pdbqqtP0yI2wxZhXzdHlhLQIHypkcIu51w3VZaj0bDfA+CxQTeH/4XfISJqiRBA==",
+  "downloadUrl": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-v1.7.3/PyleriumManager-1.7.3-Windows.zip"
 }

@@ -206,6 +206,9 @@
   fetch('latest.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).then(v => {
     if (!v?.file) return;
     document.querySelectorAll('[data-dl]').forEach(a => { a.href = v.downloadUrl || `download/${v.file}`; a.setAttribute('download', ''); a.title = `Pylerium Manager ${v.version} · ${(v.size / 1048576).toFixed(1)} MB`; });
+    // the optional natural-voice pack: the app downloads it by itself (Promo Studio → Voice-over); this link is for offline installs
+    const vp = v.voicePack, fine = document.querySelector('.pm-fine');
+    if (vp?.url && fine && !document.getElementById('voiceDl')) fine.insertAdjacentHTML('beforeend', `<span id="voiceDl"><a href="${vp.url}" download title="Unzip into the Pylerium Manager folder, or let the app download it for you">Natural voice pack</a> (optional, ${Math.round(vp.size / 1048576)} MB)</span>`);
   }).catch(() => {});
 
   // Subscribe: the Stripe Payment Link (config.js, written by PyleriumManager/vendor/stripe-setup.mjs).
