@@ -1,8 +1,8 @@
 {
   "version": "1.7.3",
-  "file": "PyleriumManager-1.7.3-Windows.zip",
-  "size": 36634716,
-  "sha256": "ac539d41c9abc7bce0afe91da22de190a9259ee0eb322503858f09deb043bcb1",
+  "file": "PyleriumManager-1.7.3-Windows-r2.zip",
+  "size": 36636369,
+  "sha256": "2af8ba1daf3b3ca6c7081c1bb13ae1b2e590ab73e6b66e12369d4a01ffc66755",
   "date": "2026-11-30",
   "notes": "Natural voices: download the Kokoro voice pack (54 voices, 9 languages, offline) right from Promo Studio, checked against this version's fingerprint, with resume, update, repair and remove. New speech settings for every voice-over: pitch, voice character (warm, broadcast, podcast, radio and more), room, volume, even loudness, de-essing, silence trimming, breath before lines, sentence pauses, how version numbers, prices, symbols, acronyms and web addresses are read, and a pronunciation list. Promo Studio's video preview no longer flickers on phones. 23 new connectors: Bluesky, Threads, Facebook Pages, Instagram, Reddit, Pinterest, Tumblr, Lemmy, Misskey, Hashnode, WordPress, Ghost, Buttondown, Kit, Slack, Microsoft Teams, Google Chat, Matrix, ntfy, webhooks, Gumroad, Lemon Squeezy and Plausible. Edit Studio: keyframed effects, 39 effects, pro viewer. Icon Studio rebuilt.",
   "voicePack": {
@@ -13,6 +13,6 @@
     "tag": "pylerium-manager-voice-de85e7c0d7ba",
     "url": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-voice-de85e7c0d7ba/PyleriumManager-VoicePack.zip"
   },
-  "signature": "sEDxCfrj0jl2HaEqSSqCUf4pdbqqtP0yI2wxZhXzdHlhLQIHypkcIu51w3VZaj0bDfA+CxQTeH/4XfISJqiRBA==",
-  "downloadUrl": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-v1.7.3/PyleriumManager-1.7.3-Windows.zip"
+  "signature": "NnM7GUbn5WQNlGy8+L7EgO6HSm3AnQeLQCWMwGL/htcpGqIRYSBg4b4U4wnEDd9VKnSS2LDa6GBw+eDEdpxgCg==",
+  "downloadUrl": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-v1.7.3/PyleriumManager-1.7.3-Windows-r2.zip"
 }
