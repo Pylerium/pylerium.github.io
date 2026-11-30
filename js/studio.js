@@ -1,6 +1,6 @@
 // Pylerium Studio public site: filters, app dialogs, YouTube players, Shorts, sharing and supporter submissions.
 // Cards and pages are pre-rendered by the hub's builder; this script only adds interaction.
-import { detailHTML, icon, esc, setCategories, categories } from './render.js?v=39ac9e3bbc';
+import { detailHTML, icon, esc, setCategories, categories } from './render.js?v=ae0b22bbbb';
 
 const D = JSON.parse(document.getElementById('site-data').textContent);
 setCategories(D.categories);
@@ -68,6 +68,7 @@ const globFilter = globs => {
 };
 function showCount(job, count) {
   for (const el of job.els) {
+    count = Math.max(count, +el.dataset.downloadCount || 0); // never below the count baked in at publish
     const value = $('b', el); if (value) value.textContent = countFormat.format(count);
     el.setAttribute('aria-label', `${countFormat.format(count)} downloads`);
     el.hidden = false;

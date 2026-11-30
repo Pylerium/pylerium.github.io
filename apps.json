@@ -134,7 +134,8 @@
     "community": false,
     "createdAt": "2026-11-22",
     "updatedAt": "2026-11-30",
-    "socialImage": "pylerium-manager/social-mx33b4rr.png"
+    "socialImage": "pylerium-manager/social-mx33b4rr.png",
+    "downloadCount": 53
   },
   {
     "id": "pagepackage",
@@ -275,7 +276,8 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-11-24",
+    "downloadCount": 4
   },
   {
     "id": "hexdrive360",
@@ -346,7 +348,7 @@
     "id": "pyleriumtv",
     "name": "pyleriumTV",
     "tagline": "Turn the media on your drives into personal TV channels with a live guide.",
-    "description": "# pyleriumTV\n\npyleriumTV turns the media on your attached drives and local storage into personal TV channels, with a live\nelectronic programme guide. It is a separate app from Pylerium Purge and does not replace your launcher.\n\n\n## Features\n\n- Responsive remote-first programme guide with a live time marker, now/next details and live progress bars\n- Channels built from whole folders or hand-picked files; mounted USB drives are detected automatically\n- Linear playback: tuning joins a programme at its wall-clock position, never at the start\n- **libVLC playback engine** — plays XviD/AVI, AC3, E-AC3 (DD+), DTS and 10-bit x265 that Android's own\n  player cannot decode. Stalled or unplayable files are retried and then skipped\n- Persistent Edit Mode (MENU): rename, create, clear and delete channels, assign folders or files\n- Paired Pylerium studio sync: address-free LAN discovery, one-time code pairing, HMAC-signed requests and\n  AES-GCM encrypted payloads. Uploads stream to the TV over an authenticated, encrypted channel, are written to a\n  hidden `.part` file, verified (size + SHA-256 + MAC), fsynced and only then atomically renamed into the library.\n  Free space is checked before a transfer starts, and orphaned partial files are cleaned up automatically\n- Pylerium graphite, orange and cyan visual system\n\n## Using it\n\n1. Open pyleriumTV. On first use Android asks for full file access (needed to browse media in the built-in\n   remote-friendly drive browser).\n2. Press **MENU** for Edit Mode, select a channel, then add a folder or several video files.\n3. Use the directional pad to browse the guide and **OK** to watch. In the player: **▲/▼** change channel,\n   **OK** pauses (resuming rejoins live), **MENU** cycles audio tracks.\n\nTo send movies from a PC, open *Edit Mode → Pair Pylerium studio* on the TV and enter the six-digit code in the\nPylerium studio.\n\n## Build\n\n```\n./gradlew assembleDebug testDebugUnitTest lintDebug\n```\n\nRequires the Android SDK (`local.properties` with `sdk.dir=...`), JDK 17+. The APK is written to\n`app/build/outputs/apk/debug/app-debug.apk`. Application id: `com.pylerium.tv`, minSdk 26.\n\n## Credits\n\nLauncher UI components derive from [CleanTV](https://github.com/JohnWayneeee/cleantv) by JohnWayneeee (MIT).\nSee [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).",
+    "description": "# pyleriumTV\n\npyleriumTV turns the media on your attached drives and local storage into personal TV channels, with a live\nelectronic programme guide. It is a separate app from Pylerium Purge and does not replace your launcher.\n\n\n## Features\n\n- Responsive remote-first programme guide with a live time marker, now/next details and live progress bars\n- Channels built from whole folders or hand-picked files; mounted USB drives are detected automatically\n- Linear playback: tuning joins a programme at its wall-clock position, never at the start\n- **libVLC playback engine** — plays XviD/AVI, AC3, E-AC3 (DD+), DTS and 10-bit x265 that Android's own\n  player cannot decode. Stalled or unplayable files are retried and then skipped\n- Persistent Edit Mode (MENU): rename, create, clear and delete channels, assign folders or files\n- Paired Pylerium studio sync: address-free LAN discovery, one-time code pairing, HMAC-signed requests and\n  AES-GCM encrypted payloads. Uploads stream to the TV over an authenticated, encrypted channel, are written to a\n  hidden `.part` file, verified (size + SHA-256 + MAC), fsynced and only then atomically renamed into the library.\n  Free space is checked before a transfer starts, and orphaned partial files are cleaned up automatically\n- Pylerium graphite, orange and cyan visual system\n\n## Using it\n\n1. Open pyleriumTV. On first use Android asks for full file access (needed to browse media in the built-in\n   remote-friendly drive browser).\n2. Press **MENU** for Edit Mode, select a channel, then add a folder or several video files.\n3. Use the directional pad to browse the guide and **OK** to watch. In the player: **▲/▼** change channel,\n   **OK** pauses (resuming rejoins live), **MENU** cycles audio tracks.\n\nTo send movies from a PC, open *Edit Mode → Pair Pylerium studio* on the TV and enter the six-digit code in the\nPylerium studio.\n\n## Build\n\n```\n./gradlew assembleDebug testDebugUnitTest lintDebug\n```\n\nRequires the Android SDK (`local.properties` with `sdk.dir=...`), JDK 17+. The APK is written to\n`app/build/outputs/apk/debug/app-debug.apk`. Application id: `com.pylerium.tv`, minSdk 26.\n\n## Credits\n\nLauncher UI components derive from [CleanTV](https://github.com/JohnWayneeee/cleantv) by JohnWayneeee (MIT).\nSee [NOTICE.md](https://github.com/Pylerium/pyleriumTV/blob/main/NOTICE.md) and [LICENSE](https://github.com/Pylerium/pyleriumTV/blob/main/LICENSE).",
     "category": "tv",
     "status": "live",
     "version": "v0.8.0",
@@ -396,7 +398,8 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-25"
+    "updatedAt": "2026-11-25",
+    "downloadCount": 16
   },
   {
     "id": "pylerium-player",
@@ -457,7 +460,8 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-11-24",
+    "downloadCount": 7
   },
   {
     "id": "pylerium-purge",
@@ -510,7 +514,8 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-25"
+    "updatedAt": "2026-11-25",
+    "downloadCount": 4
   },
   {
     "id": "speak",
@@ -544,7 +549,7 @@
     ],
     "primaryLabel": "Download",
     "primaryUrl": "https://github.com/Pylerium/Pylerium-Dialogue/releases/latest",
-    "pageUrl": "dialogue/",
+    "pageUrl": "",
     "repoUrl": "",
     "docsUrl": "",
     "videoUrl": "",
@@ -562,7 +567,8 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-11-27",
+    "downloadCount": 2
   },
   {
     "id": "hypnagogia",
@@ -600,7 +606,7 @@
     ],
     "primaryLabel": "Download",
     "primaryUrl": "https://github.com/Pylerium/Hypnagogia/releases/latest",
-    "pageUrl": "hypnagogia/",
+    "pageUrl": "",
     "repoUrl": "",
     "docsUrl": "",
     "videoUrl": "",
@@ -620,7 +626,8 @@
       }
     ],
     "community": false,
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-11-27",
+    "downloadCount": 1
   },
   {
     "id": "platypusbrowser",
@@ -662,6 +669,7 @@
     "embedCode": "",
     "changelog": [],
     "community": false,
-    "updatedAt": "2026-10-24"
+    "updatedAt": "2026-10-24",
+    "downloadCount": 0
   }
 ]

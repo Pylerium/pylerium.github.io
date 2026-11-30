@@ -268,7 +268,7 @@ export function coverHTML(app, opts = {}) {
 // Public release repositories for apps whose catalog repoUrl is blank (or private), keyed by app id. An app's own
 // "Release repository" field (releaseRepo) wins over this list.
 const KNOWN_DOWNLOAD_REPOS = { 'pylerium-manager': 'Pylerium/pylerium.github.io', speak: 'Pylerium/Pylerium-Dialogue', hypnagogia: 'Pylerium/Hypnagogia' };
-const KNOWN_DOWNLOAD_MATCH = { 'pylerium-manager': 'PyleriumManager-*.zip' }; // the site repo also hosts other files
+const KNOWN_DOWNLOAD_MATCH = { 'pylerium-manager': 'PyleriumManager-?.*.zip' }; // app versions only (not the voice pack) // the site repo also hosts other files
 const repoOf = v => String(v || '').match(/github\.com\/([\w.-]+\/[\w.-]+?)(?:\.git)?(?:[/#?].*)?$/i)?.[1] || (/^[\w.-]+\/[\w.-]+$/.test(v || '') ? v : '');
 // The GitHub "owner/name" whose release downloads a card counts, or '' when none is known.
 export function downloadRepoOf(app) {
@@ -305,7 +305,7 @@ export function cardHTML(app, opts = {}) {
   <div class="pcard-foot">
     ${pl ? `<a class="btn-acc" href="${esc(pl.url)}"${pl.gate ? ` data-gate="${esc(app.id)}"` : ext(pl.url)} title="${esc(pl.label)}"><span class="lbl">${esc(pl.label)}</span>${icon('arrow')}</a>` : `<span class="btn-ghost-static">${esc(statusOf(app.status).label)}</span>`}
     <span class="sp"></span>
-    ${downloadRepo ? `<span class="pcard-downloads" data-download-repo="${esc(downloadRepo)}"${downloadMatchOf(app) ? ` data-download-match="${esc(downloadMatchOf(app))}"` : ''} title="Downloads from GitHub releases" hidden>${icon('download')}<b></b><span class="u">downloads</span></span>` : ''}
+    ${downloadRepo ? `<span class="pcard-downloads" data-download-repo="${esc(downloadRepo)}"${downloadMatchOf(app) ? ` data-download-match="${esc(downloadMatchOf(app))}"` : ''} title="Downloads from GitHub releases"${Number.isFinite(app.downloadCount) ? ` data-download-count="${app.downloadCount}" aria-label="${app.downloadCount.toLocaleString('en')} downloads"` : ' hidden'}>${icon('download')}<b>${Number.isFinite(app.downloadCount) ? app.downloadCount.toLocaleString('en') : ''}</b><span class="u">downloads</span></span>` : ''}
     ${showsSourceIcon(app, pl) ? `<a class="ibtn" href="${esc(href(app.repoUrl, base))}" target="_blank" rel="noopener" title="Source on GitHub" aria-label="Source on GitHub">${icon('github')}</a>` : ''}
     <a class="details" href="${link}" data-app="${esc(app.id)}">Details${icon('chevron')}</a>
   </div>${opts.wide ? '</div>' : ''}
