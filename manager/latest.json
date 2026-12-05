@@ -1,10 +1,10 @@
 {
-  "version": "1.7.3",
-  "file": "PyleriumManager-1.7.3-Windows-r2.zip",
-  "size": 36636369,
-  "sha256": "2af8ba1daf3b3ca6c7081c1bb13ae1b2e590ab73e6b66e12369d4a01ffc66755",
-  "date": "2026-11-30",
-  "notes": "Natural voices: download the Kokoro voice pack (54 voices, 9 languages, offline) right from Promo Studio, checked against this version's fingerprint, with resume, update, repair and remove. New speech settings for every voice-over: pitch, voice character (warm, broadcast, podcast, radio and more), room, volume, even loudness, de-essing, silence trimming, breath before lines, sentence pauses, how version numbers, prices, symbols, acronyms and web addresses are read, and a pronunciation list. Promo Studio's video preview no longer flickers on phones. 23 new connectors: Bluesky, Threads, Facebook Pages, Instagram, Reddit, Pinterest, Tumblr, Lemmy, Misskey, Hashnode, WordPress, Ghost, Buttondown, Kit, Slack, Microsoft Teams, Google Chat, Matrix, ntfy, webhooks, Gumroad, Lemon Squeezy and Plausible. Edit Studio: keyframed effects, 39 effects, pro viewer. Icon Studio rebuilt.",
+  "version": "1.7.4",
+  "file": "PyleriumManager-1.7.4-Windows.zip",
+  "size": 36706977,
+  "sha256": "62c478570e433336b49b5dd4bdb6c4bf21d7051dbf47c8b6014c002b59c5f74e",
+  "date": "2026-12-05",
+  "notes": "Insights: a full business dashboard with website visitors, most popular apps, conversion rates, traffic sources (search, social, AI assistants, email, campaigns and referrers), revenue by app, monthly and yearly earnings, download history, goals, a conversion funnel, countries, devices and CSV export. Visitor stats are privacy-friendly (no cookies, no IP addresses) and run on your own Cloudflare account. Releases: create public or private GitHub repositories and publish releases from each app, with drag-and-drop or project-folder uploads, live progress, checksums, release notes written from your commits, drafts and pre-releases, and one click to put the new version on the app. A new app wizard sets up the app, its repository and its page in four steps. Ambient mode: nine one-click looks, new forest, islands, synthwave and deep-space landscapes, sun rays, reflections, film grain, custom sky colours, widget styles and fonts, a giant clock, confetti or fireworks with an optional chime, and new Visitors, Top apps, Monthly goal and quote widgets. Customising ambient mode or the site now keeps your place instead of jumping the page, and the Live dashboard uses the full width on large screens.",
   "voicePack": {
     "version": "de85e7c0d7ba",
     "file": "PyleriumManager-VoicePack.zip",
@@ -13,6 +13,6 @@
     "tag": "pylerium-manager-voice-de85e7c0d7ba",
     "url": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-voice-de85e7c0d7ba/PyleriumManager-VoicePack.zip"
   },
-  "signature": "NnM7GUbn5WQNlGy8+L7EgO6HSm3AnQeLQCWMwGL/htcpGqIRYSBg4b4U4wnEDd9VKnSS2LDa6GBw+eDEdpxgCg==",
-  "downloadUrl": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-v1.7.3/PyleriumManager-1.7.3-Windows-r2.zip"
+  "signature": "ESCW235yhAordeNs75RPaH8+PtIpPIsbtXxXCP3+aGgqWh1/0/dIpbCsmOBEfnr8m58QMG9alf2Fze3OPVN1Ag==",
+  "downloadUrl": "https://github.com/Pylerium/pylerium.github.io/releases/download/pylerium-manager-v1.7.4/PyleriumManager-1.7.4-Windows.zip"
 }
