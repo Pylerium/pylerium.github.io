@@ -1,0 +1,74 @@
+{
+ "/": {
+  "h": "1453cfd00674cbd2",
+  "d": "2026-12-05"
+ },
+ "/manager/": {
+  "h": "9483832182021e52",
+  "d": "2026-12-05"
+ },
+ "/manager/privacy/": {
+  "h": "f16d14295b7bedd8",
+  "d": "2026-12-05"
+ },
+ "/manager/refunds/": {
+  "h": "2021eb2403d95fa1",
+  "d": "2026-12-05"
+ },
+ "/pagepackage/": {
+  "h": "838edc92fb892ea4",
+  "d": "2026-12-05"
+ },
+ "/privacy.html": {
+  "h": "0ebcf514a009b145",
+  "d": "2026-12-05"
+ },
+ "/refunds.html": {
+  "h": "0de06469f5e5de16",
+  "d": "2026-12-05"
+ },
+ "/studio/": {
+  "h": "37655e949f46dd4b",
+  "d": "2026-12-05"
+ },
+ "/apps/hexdrive360/": {
+  "h": "c1c4d7ff4add19dc",
+  "d": "2026-12-05"
+ },
+ "/apps/hypnagogia/": {
+  "h": "54807e35b96f5400",
+  "d": "2026-12-05"
+ },
+ "/apps/pagepackage/": {
+  "h": "12f64bd26f4cbd12",
+  "d": "2026-12-05"
+ },
+ "/apps/platypusbrowser/": {
+  "h": "2a1e2f1c993a9a0a",
+  "d": "2026-12-05"
+ },
+ "/apps/pylerium-manager/": {
+  "h": "6a87652d994acbe8",
+  "d": "2026-12-05"
+ },
+ "/apps/pylerium-player/": {
+  "h": "6274caf68cb34d1e",
+  "d": "2026-12-05"
+ },
+ "/apps/pylerium-purge/": {
+  "h": "c2f0354d04ebf46a",
+  "d": "2026-12-05"
+ },
+ "/apps/pylerium-studio/": {
+  "h": "ce893219437bbded",
+  "d": "2026-12-05"
+ },
+ "/apps/pyleriumtv/": {
+  "h": "d757ae49a822a457",
+  "d": "2026-12-05"
+ },
+ "/apps/speak/": {
+  "h": "8fc6e1481d018c92",
+  "d": "2026-12-05"
+ }
+}
