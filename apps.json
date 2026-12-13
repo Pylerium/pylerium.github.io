@@ -321,7 +321,6 @@
       "JRPC2"
     ],
     "primaryLabel": "BUY NOW",
-    "primaryUrl": "https://buy.stripe.com/bJe00l6Tw5X190x5bPdAk02",
     "pageUrl": "",
     "docsUrl": "",
     "videoUrl": "hexdrive360/promo.mp4",
@@ -354,6 +353,8 @@
     ],
     "community": false,
     "updatedAt": "2026-11-22",
+    "gate": true,
+    "gateLabel": "BUY NOW",
     "paid": true
   },
   {
@@ -664,18 +665,17 @@
       "QEMU"
     ],
     "primaryLabel": "Download",
-    "primaryUrl": "https://github.com/Pylerium/PlatypusBrowser/archive/refs/heads/main.zip",
     "pageUrl": "",
-    "repoUrl": "https://github.com/Pylerium/PlatypusBrowser",
     "docsUrl": "",
     "videoUrl": "",
     "showSource": false,
-    "installCommand": "https://github.com/Pylerium/PlatypusBrowser.git",
     "features": [],
     "embedTitle": "Change your telemetry!",
     "embedCode": "",
     "changelog": [],
     "community": false,
-    "updatedAt": "2026-10-24"
+    "updatedAt": "2026-10-24",
+    "gate": true,
+    "gateLabel": "Download"
   }
 ]
