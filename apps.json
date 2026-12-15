@@ -1,5 +1,59 @@
 [
   {
+    "id": "exo-engine",
+    "name": "Exo Engine",
+    "tagline": "Open-world zombie survival. Build, wire, drive and survive, in your browser.",
+    "description": "",
+    "category": "web",
+    "status": "beta",
+    "version": "v1.0.0",
+    "platform": "Browser Game",
+    "price": "Play Now",
+    "requirements": "Browser",
+    "badge": "SALES",
+    "featured": true,
+    "accent": "ember",
+    "glyph": "gamepad",
+    "iconImage": "exo-engine/icon.png",
+    "cover": "exo-engine/image-2026-12-16-011442172.png",
+    "screenshots": [
+      "exo-engine/image-2026-12-16-011434312.png"
+    ],
+    "metricLabel": "Survive",
+    "metricValue": "100% IN YOUR BROWSER",
+    "techStack": [
+      "Python",
+      "HTML",
+      "JaveScript",
+      "+More"
+    ],
+    "primaryLabel": "Play Now",
+    "primaryUrl": "https://pylerium.com",
+    "pageUrl": "",
+    "repoUrl": "",
+    "docsUrl": "",
+    "videoUrl": "",
+    "installCommand": "",
+    "features": [
+      "Open-world zombie survival.",
+      "Build, wire, drive and survive, in your",
+      "browser.",
+      "Sign-in to save Dingo Dollars($DD) and progress."
+    ],
+    "embedTitle": "",
+    "embedCode": "",
+    "changelog": [
+      {
+        "ver": "v1.0.0",
+        "date": "Dec 2026",
+        "note": "Release version 1.0 - Alpha build version 10.0"
+      }
+    ],
+    "community": false,
+    "createdAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
     "id": "pylerium-manager",
     "name": "Pylerium Manager",
     "tagline": "Your app studio’s website, store and sales, run from your desktop.",
