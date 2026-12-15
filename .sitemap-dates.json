@@ -1,6 +1,6 @@
 {
  "/": {
-  "h": "fb3fed0a20ce8040",
+  "h": "decb6be2680be21e",
   "d": "2026-12-15"
  },
  "/manager/": {
@@ -32,43 +32,43 @@
   "d": "2026-12-05"
  },
  "/apps/hexdrive360/": {
-  "h": "e08693c3d9b280a7",
+  "h": "dcd096a310f0e601",
   "d": "2026-12-15"
  },
  "/apps/hypnagogia/": {
-  "h": "7d39bf50ad1fefe3",
+  "h": "a72680b126ccb251",
   "d": "2026-12-15"
  },
  "/apps/pagepackage/": {
-  "h": "82e3c21b197e2926",
+  "h": "d3dc0b7c402cf1ed",
   "d": "2026-12-15"
  },
  "/apps/platypusbrowser/": {
-  "h": "97621ac42398a3b5",
+  "h": "c213e84668636876",
   "d": "2026-12-15"
  },
  "/apps/pylerium-manager/": {
-  "h": "38b782b41f4d45d6",
+  "h": "55fbc468ec7835ad",
   "d": "2026-12-15"
  },
  "/apps/pylerium-player/": {
-  "h": "27855f5edb952064",
+  "h": "60cd906613d19b20",
   "d": "2026-12-15"
  },
  "/apps/pylerium-purge/": {
-  "h": "0a78783b257050fc",
+  "h": "b1ee6cf4a61cc66a",
   "d": "2026-12-15"
  },
  "/apps/pylerium-studio/": {
-  "h": "537731c3a3521a01",
+  "h": "4527617487875b87",
   "d": "2026-12-15"
  },
  "/apps/pyleriumtv/": {
-  "h": "20590b4463396ead",
+  "h": "37c108e4b9443c16",
   "d": "2026-12-15"
  },
  "/apps/speak/": {
-  "h": "fd463d5b7a1fc00d",
+  "h": "accaa36438ad0215",
   "d": "2026-12-15"
  }
 }
