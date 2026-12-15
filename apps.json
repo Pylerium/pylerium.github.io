@@ -15,9 +15,11 @@
     "accent": "ember",
     "glyph": "gamepad",
     "iconImage": "exo-engine/icon.png",
-    "cover": "exo-engine/image-2026-12-16-011442172.png",
+    "cover": "exo-engine/image-2026-12-16-043518622.png",
     "screenshots": [
-      "exo-engine/image-2026-12-16-011434312.png"
+      "exo-engine/image-2026-12-16-011434312.png",
+      "exo-engine/thumbnail-1.png",
+      "exo-engine/thumbnail-2.png"
     ],
     "metricLabel": "Survive",
     "metricValue": "100% IN YOUR BROWSER",
