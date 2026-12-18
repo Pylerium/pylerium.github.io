@@ -10,5 +10,5 @@ window.PM_SHOP = {
   interval: 'month',
   plan: 'Pylerium Manager Pro',
   planNote: 'Billed monthly. Cancel any time. Prices include any applicable tax.',
-  support: 'danqhu3@gmail.com'
+  support: 'support@pylerium.com'
 };
