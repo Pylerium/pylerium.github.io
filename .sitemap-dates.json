@@ -1,78 +1,78 @@
 {
  "/": {
-  "h": "c3cbd1685b198cee",
+  "h": "480117f3a063d8bf",
   "d": "2026-12-18"
  },
  "/manager/": {
-  "h": "9483832182021e52",
-  "d": "2026-12-05"
+  "h": "5468b6fb9754bebd",
+  "d": "2026-12-18"
  },
  "/manager/privacy/": {
-  "h": "f16d14295b7bedd8",
-  "d": "2026-12-05"
+  "h": "124d5024164a2099",
+  "d": "2026-12-18"
  },
  "/manager/refunds/": {
-  "h": "2021eb2403d95fa1",
-  "d": "2026-12-05"
+  "h": "2bb9fcfd2167523b",
+  "d": "2026-12-18"
  },
  "/pagepackage/": {
-  "h": "d49d5f1cf4fb902d",
-  "d": "2026-12-09"
+  "h": "befd971a1a6c5c3d",
+  "d": "2026-12-18"
  },
  "/privacy.html": {
-  "h": "0ebcf514a009b145",
-  "d": "2026-12-05"
+  "h": "f2c6e86e46de3a7d",
+  "d": "2026-12-18"
  },
  "/refunds.html": {
-  "h": "0de06469f5e5de16",
-  "d": "2026-12-05"
+  "h": "c5b8ed2cd2008666",
+  "d": "2026-12-18"
  },
  "/studio/": {
-  "h": "37655e949f46dd4b",
-  "d": "2026-12-05"
+  "h": "d63d08bae29fbc27",
+  "d": "2026-12-18"
  },
  "/apps/exo-engine/": {
-  "h": "a487756aa34cd57f",
+  "h": "2dac2d97d237584c",
   "d": "2026-12-18"
  },
  "/apps/hexdrive360/": {
-  "h": "5bc14ba417bb77ab",
+  "h": "f600b553e33a7b3b",
   "d": "2026-12-18"
  },
  "/apps/hypnagogia/": {
-  "h": "d1beaa6bb4361501",
+  "h": "94d5d76e0867fa9a",
   "d": "2026-12-18"
  },
  "/apps/pagepackage/": {
-  "h": "f1bad20d0847769d",
+  "h": "6ebfa2d87751d72c",
   "d": "2026-12-18"
  },
  "/apps/platypusbrowser/": {
-  "h": "5a792e06e4c7fd9c",
+  "h": "04715c0168fe7400",
   "d": "2026-12-18"
  },
  "/apps/pylerium-manager/": {
-  "h": "893edaaeb72d759e",
+  "h": "9873d0cab50446eb",
   "d": "2026-12-18"
  },
  "/apps/pylerium-player/": {
-  "h": "02f2d43bb945665c",
+  "h": "5e567f3c059f1eed",
   "d": "2026-12-18"
  },
  "/apps/pylerium-purge/": {
-  "h": "3c7d7896a0e75391",
+  "h": "df6242fbd5c6c3be",
   "d": "2026-12-18"
  },
  "/apps/pylerium-studio/": {
-  "h": "c69ab8aecab7e3d9",
+  "h": "74937c0d0afe157f",
   "d": "2026-12-18"
  },
  "/apps/pyleriumtv/": {
-  "h": "7a81b88d1664e0b3",
+  "h": "3ff2356702c67884",
   "d": "2026-12-18"
  },
  "/apps/speak/": {
-  "h": "ddce5741185984fd",
+  "h": "3edef6bfd2df92ef",
   "d": "2026-12-18"
  }
 }
