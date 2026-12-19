@@ -5,8 +5,8 @@
     "tagline": "This is for @cunnon_",
     "description": "",
     "category": "web",
-    "status": "dev",
-    "version": "untagged-b9cd830fc1a8ef9bdaff",
+    "status": "live",
+    "version": "untagged-3b32f83c733b4df233bb",
     "platform": "vite react",
     "price": "For cunnon_",
     "requirements": "",
@@ -33,6 +33,11 @@
     "embedTitle": "",
     "embedCode": "",
     "changelog": [
+      {
+        "ver": "untagged-3b32f83c733b4df233bb",
+        "date": "Dec 2026",
+        "note": "Version untagged-3b32f83c733b4df233bb"
+      },
       {
         "ver": "untagged-18acbb7011b311a8d24c",
         "date": "Dec 2026",
