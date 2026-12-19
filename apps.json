@@ -1,5 +1,48 @@
 [
   {
+    "id": "nexus-ai-fleet",
+    "name": "Nexus AI Fleet",
+    "tagline": "This is for @cunnon_",
+    "description": "",
+    "category": "web",
+    "status": "dev",
+    "version": "untagged-9b79c579495e40941ee7",
+    "platform": "vite react",
+    "price": "For cunnon_",
+    "requirements": "",
+    "badge": "",
+    "featured": false,
+    "accent": "sky",
+    "glyph": "crown",
+    "iconImage": "",
+    "cover": "",
+    "screenshots": [],
+    "metricLabel": "",
+    "metricValue": "",
+    "techStack": [],
+    "primaryLabel": "Download",
+    "primaryUrl": "https://github.com/Pylerium/nexus-ai-fleet/releases/latest",
+    "pageUrl": "",
+    "docsUrl": "",
+    "videoUrl": "",
+    "showSource": false,
+    "releaseRepo": "Pylerium/nexus-ai-fleet",
+    "installCommand": "",
+    "features": [],
+    "embedTitle": "",
+    "embedCode": "",
+    "changelog": [
+      {
+        "ver": "untagged-9b79c579495e40941ee7",
+        "date": "Dec 2026",
+        "note": "Version untagged-9b79c579495e40941ee7"
+      }
+    ],
+    "community": false,
+    "createdAt": "2026-12-19",
+    "updatedAt": "2026-12-19"
+  },
+  {
     "id": "exo-engine",
     "name": "Exo Engine",
     "tagline": "Open-world zombie survival. Build, wire, drive and survive, in your browser.",
