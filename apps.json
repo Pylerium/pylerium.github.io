@@ -1,26 +1,27 @@
 [
   {
     "id": "nexus-ai-fleet",
-    "name": "NEXUS",
-    "tagline": "Orchestrate AI-agent teams from one command center.",
-    "description": "NEXUS is a 3D command center for coordinating AI-agent teams. Clinton, the core orchestrator, drafts bounded plans and dispatches work to configured agent seats, including multiple seats from one provider.\n\n- Review and approve plans before execution.\n- Inspect agent status, connections, and telemetry in the operations universe.\n- Collect worker results and final handoffs; OpenHands actions remain individually approval-gated.",
+    "name": "Nexus AI Fleet",
+    "tagline": "This is for @cunnon_",
+    "description": "This is for @cunnon_",
     "category": "web",
     "status": "live",
     "version": "untagged-3b32f83c733b4df233bb",
-    "platform": "Modern browser · WebGL",
+    "platform": "vite react",
     "price": "For cunnon_",
     "requirements": "",
     "badge": "",
     "featured": false,
     "accent": "sky",
     "glyph": "crown",
-    "iconImage": "",
-    "cover": "",
+    "iconImage": "nexus-ai-fleet/favicon.png",
+    "cover": "nexus-ai-fleet/promo-cover-mxv3n6kw.png",
     "screenshots": [
-      "nexus-ai-fleet/shot-mxv3629b73d4-001.png"
+      "nexus-ai-fleet/promo-youtube-mxv3n4rh.png",
+      "nexus-ai-fleet/promo-cws-shot-mxv3n5bg.png"
     ],
-    "metricLabel": "",
-    "metricValue": "",
+    "metricLabel": "AGENTIC",
+    "metricValue": "FLEET",
     "techStack": [],
     "primaryLabel": "Download",
     "primaryUrl": "https://github.com/Pylerium/nexus-ai-fleet/releases/latest",
@@ -63,8 +64,7 @@
     ],
     "community": false,
     "createdAt": "2026-12-19",
-    "updatedAt": "2026-12-19",
-    "socialImage": "nexus-ai-fleet/social-mxv3ed2v.png"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "exo-engine",
