@@ -1,13 +1,13 @@
 [
   {
     "id": "nexus-ai-fleet",
-    "name": "Nexus AI Fleet",
-    "tagline": "This is for @cunnon_",
-    "description": "This is for @cunnon_",
+    "name": "NEXUS",
+    "tagline": "Orchestrate AI-agent teams from one command center.",
+    "description": "NEXUS is a 3D command center for coordinating AI-agent teams. Clinton, the core orchestrator, drafts bounded plans and dispatches work to configured agent seats, including multiple seats from one provider.\n\n- Review and approve plans before execution.\n- Inspect agent status, connections, and telemetry in the operations universe.\n- Collect worker results and final handoffs; OpenHands actions remain individually approval-gated.",
     "category": "web",
     "status": "live",
     "version": "untagged-3b32f83c733b4df233bb",
-    "platform": "vite react",
+    "platform": "Modern browser · WebGL",
     "price": "For cunnon_",
     "requirements": "",
     "badge": "",
@@ -16,7 +16,9 @@
     "glyph": "crown",
     "iconImage": "",
     "cover": "",
-    "screenshots": [],
+    "screenshots": [
+      "nexus-ai-fleet/shot-mxv3629b73d4-001.png"
+    ],
     "metricLabel": "",
     "metricValue": "",
     "techStack": [],
@@ -61,7 +63,8 @@
     ],
     "community": false,
     "createdAt": "2026-12-19",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-19",
+    "socialImage": "nexus-ai-fleet/social-mxv3ed2v.png"
   },
   {
     "id": "exo-engine",
